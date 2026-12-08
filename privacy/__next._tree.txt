@@ -1,0 +1,7 @@
+:HL["/yaknoi/_next/static/chunks/1qwo5ujxg9mfi.css","style"]
+:HL["/yaknoi/_next/static/media/29e2a75af8e45044-s.p.2kjei9psvcorz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/yaknoi/_next/static/media/728ec2113596f217-s.p.3tm3xjr2tc5ut.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/yaknoi/yak-noi-icon.png","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"privacy","h":96,"c":"$Q2"}]]
+0:{"b":"vBBLdQ9R2gb2mkcN4GfYU","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
